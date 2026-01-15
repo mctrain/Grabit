@@ -2,6 +2,7 @@ import { BaseScraper, ScrapedProduct, ScraperConfig } from './base';
 import { AmazonScraper } from './amazon';
 import { JDScraper } from './jd';
 import { TaobaoScraper } from './taobao';
+import { Insta360Scraper } from './insta360';
 import { CustomScraper } from './custom';
 
 export { BaseScraper, ScrapedProduct, ScraperConfig };
@@ -10,6 +11,7 @@ const scraperMap: Record<string, new () => BaseScraper> = {
   amazon: AmazonScraper,
   jd: JDScraper,
   taobao: TaobaoScraper,
+  insta360: Insta360Scraper,
   pinduoduo: CustomScraper, // Will implement specific scraper later
   suning: CustomScraper,
   ebay: CustomScraper,

@@ -53,6 +53,11 @@ export function TaskActions({ task }: TaskActionsProps) {
           详情
         </Button>
       </Link>
+      <Link href={`/dashboard/tasks/${task.id}/edit`}>
+        <Button variant="outline" size="sm">
+          编辑
+        </Button>
+      </Link>
       <Button variant="outline" size="sm" onClick={toggleActive} disabled={loading}>
         {task.isActive ? '暂停' : '启用'}
       </Button>

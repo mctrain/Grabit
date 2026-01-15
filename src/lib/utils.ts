@@ -34,6 +34,7 @@ export function getSiteTypeFromUrl(url: string): string {
     if (hostname.includes('ebay')) return 'ebay';
     if (hostname.includes('bestbuy')) return 'bestbuy';
     if (hostname.includes('newegg')) return 'newegg';
+    if (hostname.includes('insta360')) return 'insta360';
 
     return 'custom';
   } catch {
@@ -50,5 +51,6 @@ export const SITE_TYPES = {
   ebay: { name: 'eBay', icon: '🛍️', color: 'blue' },
   bestbuy: { name: 'BestBuy', icon: '🏪', color: 'blue' },
   newegg: { name: 'Newegg', icon: '🥚', color: 'orange' },
+  insta360: { name: 'Insta360', icon: '📷', color: 'blue' },
   custom: { name: '自定义', icon: '🔧', color: 'gray' },
 } as const;
